@@ -29,6 +29,9 @@
     <section class="content-section" id="news" aria-labelledby="news-title">
       <h2 id="news-title">News</h2>
       <dl class="news-list">
+        <div><dt><time datetime="2026-12">Dec 2026</time></dt><dd>We released <a href="#touchwam">TouchWAM</a> along with the code, datasets, and model checkpoints for tactile dexterous manipulation.</dd></div>
+        <div><dt><time datetime="2026-11">Nov 2026</time></dt><dd>We open-sourced <a href="#robouse-rsi">RoboUse-RSI</a>, a framework for studying how robot agents improve through repeated attempts.</dd></div>
+        <div><dt><time datetime="2026-09">Sep 2026</time></dt><dd>Our <a href="#dewo">DEWO</a> preprint explores how robots can learn from both successes and failures after deployment.</dd></div>
         <div><dt><time datetime="2026-03">Mar 2026</time></dt><dd>Started my Ph.D. journey at Harbin Institute of Technology, Shenzhen!</dd></div>
         <div><dt><time datetime="2026-02">Feb 2026</time></dt><dd>Wrapped up two rewarding years as a machine learning engineer at XPENG Motors.</dd></div>
       </dl>
@@ -36,6 +39,47 @@
 
     <section class="content-section" id="research" aria-labelledby="research-title">
       <h2 id="research-title">Selected Research</h2>
+      <article class="publication" id="touchwam">
+        <a class="publication-image" href="https://touchwam.phanes-ai.com/"><img src="{{root}}assets/images/touchwam.webp" width="1000" height="723" alt="TouchWAM combines data from different hands, tactile sensors, and robot arms for training" loading="lazy"></a>
+        <div class="publication-info">
+          <h3><a href="https://touchwam.phanes-ai.com/">TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models</a></h3>
+          <p class="authors">Jianyi Zhou, Yunhao Li, Jiangbo Pei, Feiyang Hong, Maosheng Sun, Kai Tang, Junyu Qu, Daoxuan Zhang, Yujie Wei, Yongjue Cen, Xushi Wang, Weisheng Dai, <strong>Ziteng Gao</strong>, Kaiyu Hu, Weili Guan, Shuo Yang</p>
+          <p class="publication-affiliation">arXiv preprint · December 2026</p>
+          <p class="publication-description">TouchWAM learns from 8,048 hours of human and robot data to predict video, actions, and touch. When a robot feels contact that differs from its prediction, it can adjust its movements in real time.</p>
+          <div class="publication-links">
+            <a class="text-link" href="https://touchwam.phanes-ai.com/">Project page <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://arxiv.org/abs/2612.09653">arXiv <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://arxiv.org/pdf/2612.09653">PDF <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/PhanesAI/TouchWAM">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="publication" id="robouse-rsi">
+        <a class="publication-image" href="https://deephys.github.io/RoboUse-RSI-Website/"><img src="{{root}}assets/images/robouse-rsi.webp" width="1000" height="480" alt="RoboUse-RSI connects context, execution, evaluation, and learning in a feedback loop" loading="lazy"></a>
+        <div class="publication-info">
+          <h3><a href="https://deephys.github.io/RoboUse-RSI-Website/">RoboUse-RSI: Composable Infrastructure for Embodied Recursive Self-Improvement</a></h3>
+          <p class="authors">Zixuan Xiong, <strong>Ziteng Gao</strong>, Xiangcheng Zhan, Weisheng Dai, Feiyang Hong, Jiangbo Pei, Shuo Yang</p>
+          <p class="publication-affiliation">Open-source framework · November 2026 · Technical report coming soon</p>
+          <p class="publication-description">RoboUse-RSI lets researchers change how a robot agent remembers past attempts, executes actions, and evaluates the results. They can then compare different learning strategies under the same resource budget.</p>
+          <div class="publication-links">
+            <a class="text-link" href="https://deephys.github.io/RoboUse-RSI-Website/">Project page <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="publication" id="dewo">
+        <a class="publication-image" href="https://arxiv.org/abs/2609.37398"><img src="{{root}}assets/images/dewo.webp" width="1000" height="492" alt="DEWO groups robot trials by outcome and uses them to train a world action model" loading="lazy"></a>
+        <div class="publication-info">
+          <h3><a href="https://arxiv.org/abs/2609.37398">Direct Experience World-Model Optimization: Learning the World Beyond Action Imitation</a></h3>
+          <p class="authors">Xiangcheng Zhan, Zirui Chen, Yicheng Zhao, <strong>Ziteng Gao</strong>, Shuo Yang</p>
+          <p class="publication-affiliation">arXiv preprint · September 2026</p>
+          <p class="publication-description">DEWO identifies moments when similar robot actions lead to different outcomes. It learns from videos of what happens next and uses those predictions to guide the robot when progress stalls.</p>
+          <div class="publication-links">
+            <a class="text-link" href="https://arxiv.org/abs/2609.37398">arXiv <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://arxiv.org/pdf/2609.37398">PDF <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
       <article class="publication">
         <a class="publication-image" href="https://jianyi2004.github.io/TouchAnything-Website/"><img src="{{root}}assets/images/TouchAnytining.png" width="2463" height="1050" alt="TouchAnything overview: bimanual tactile estimation from egocentric video" loading="lazy"></a>
         <div class="publication-info">
